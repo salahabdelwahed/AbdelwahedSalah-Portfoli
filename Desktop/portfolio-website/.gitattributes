@@ -1,0 +1,13 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.psd filter=lfs diff=lfs merge=lfs -text
+mon-gros-fichier.dat filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+*.avi filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.ai filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+path/to/specific-large-file.ext filter=lfs diff=lfs merge=lfs -text
+path/to/large-file.ext filter=lfs diff=lfs merge=lfs -text
+/Desktop/portfolio-website/to/large-file.ext filter=lfs diff=lfs merge=lfs -text
+path/to/large-file.ext filter=lfs diff=lfs merge=lfs -text
